@@ -391,6 +391,14 @@
         "tags": "moscow"
       },
       {
+        "name": "Дорожное Радио",
+        "url": "https://hls-01-dorognoe-nostalgia.emgsound.ru/19/128/playlist.m3u8",
+        "bitrate": 116,
+        "codec": "AAC",
+        "favicon": "https://ui-avatars.com/api/?name=%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+        "tags": "eastern-europe, ru, russia"
+      },
+      {
         "name": "Дорожное радио НН",
         "url": "https://dorognoe.hostingradio.ru/dorognoe_acc",
         "bitrate": 0,
@@ -407,9 +415,9 @@
         "tags": ""
       }
     ],
-    "homepage": "https://dorognoe.ru/",
+    "homepage": "https://hls-01-dorognoe-nostalgia.emgsound.ru/",
     "favicon": "https://dorognoe.ru/assets/default/i/fav_114x114.png",
-    "tags": "moscow"
+    "tags": "eastern-europe, ru, russia"
   },
   {
     "name": "ДРК-Петровск",
@@ -1158,14 +1166,6 @@
         "tags": ""
       },
       {
-        "name": "Radio 7",
-        "url": "https://radio7server.streamr.ru:8040/radio7256.mp3",
-        "bitrate": 0,
-        "codec": "MP3",
-        "favicon": "https://radio7.ru/favicon.png",
-        "tags": ""
-      },
-      {
         "name": "Radio 7 Moscow",
         "url": "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
         "bitrate": 320,
@@ -1183,7 +1183,7 @@
       }
     ],
     "homepage": "https://radio7.ru/",
-    "favicon": "https://radio7.ru/favicon.png",
+    "favicon": "",
     "tags": ""
   },
   {
@@ -2128,11 +2128,11 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Dancecore",
-        "url": "http://radiorecord.hostingradio.ru/dc96.aacp",
+        "name": "Радио Рекорд Breaks",
+        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
         "bitrate": 0,
         "codec": "AAC",
-        "favicon": "http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
+        "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
         "tags": ""
       },
       {
@@ -2905,6 +2905,10 @@
     "streams": []
   },
   {
+    "name": "Русский Витязь",
+    "streams": []
+  },
+  {
     "name": "Русское радио",
     "streams": [
       {
@@ -3281,14 +3285,6 @@
       },
       {
         "name": "DFM",
-        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": ""
-      },
-      {
-        "name": "DFM",
         "url": "https://hls-01-dfm.hostingradio.ru/dfm/playlist.m3u8",
         "bitrate": 100,
         "codec": "AAC",
@@ -3581,6 +3577,22 @@
     "streams": [
       {
         "name": "Rock FM",
+        "url": "http://nashe.streamr.ru/rock-128.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+        "tags": "russian rock"
+      },
+      {
+        "name": "ROCK FM",
+        "url": "http://nashe1.hostingradio.ru/rock-128.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
+        "tags": ""
+      },
+      {
+        "name": "Rock FM",
         "url": "http://nashe2.hostingradio.ru/rock-128.mp3",
         "bitrate": 0,
         "codec": "MP3",
@@ -3602,27 +3614,11 @@
         "codec": "AAC+",
         "favicon": "",
         "tags": ""
-      },
-      {
-        "name": "Folk Rock",
-        "url": "http://79.111.14.76:8000/folkrock",
-        "bitrate": 320,
-        "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
-      },
-      {
-        "name": "Acoustic Rock Radio",
-        "url": "http://live-radio.ru:8111/live",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "http://live-radio.ru/favicon.png",
-        "tags": "accordion, acoustic, acoustic rock, autor-interprete, cantautor"
       }
     ],
-    "homepage": "https://www.rockfm.ru/",
-    "favicon": "https://www.rockfm.ru/favicons/apple-touch-icon.png",
-    "tags": ""
+    "homepage": "http://www.rockfm.ru/",
+    "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+    "tags": "russian rock"
   },
   {
     "name": "Royal Radio",

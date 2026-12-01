@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1796044168711,
+  "exportDate": 1796157552352,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -642,6 +642,12 @@
         },
         {
           "name": "Рок Радио",
+          "freq": 103.9,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Русский Витязь",
           "freq": 103.9,
           "isDeleted": false,
           "deletedAt": null
@@ -9172,12 +9178,6 @@
           "deletedAt": null
         },
         {
-          "name": "(ПЛАН) Радио Родных Дорог",
-          "freq": 91.9,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "1 декабря 1998 — 16 августа 2002",
           "freq": 102.8,
           "isDeleted": false,
@@ -9276,6 +9276,12 @@
         {
           "name": "Радио Монте-Карло",
           "freq": 87.5,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Родных Дорог",
+          "freq": 91.9,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12632,6 +12638,12 @@
       "type": "station",
       "city": "Тюмень",
       "name": "Relax FM (Россия)",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Барнаул",
+      "name": "Рок Радио",
       "reason": "glitch_protect"
     },
     {
