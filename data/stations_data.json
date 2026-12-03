@@ -572,7 +572,7 @@
     "streams": [
       {
         "name": "КРАСНОЯРСК FM",
-        "url": "https://stream2.krasnoyarskfm.ru/krasnoyarskfm_mp3",
+        "url": "https://stream1.krasnoyarskfm.ru/krasnoyarskfm_mp3",
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "null",
@@ -1166,6 +1166,14 @@
         "tags": ""
       },
       {
+        "name": "Radio 7",
+        "url": "https://radio7server.streamr.ru:8040/radio7256.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://radio7.ru/favicon.png",
+        "tags": ""
+      },
+      {
         "name": "Radio 7 Moscow",
         "url": "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
         "bitrate": 320,
@@ -1183,7 +1191,7 @@
       }
     ],
     "homepage": "https://radio7.ru/",
-    "favicon": "",
+    "favicon": "https://radio7.ru/favicon.png",
     "tags": ""
   },
   {
@@ -1848,12 +1856,12 @@
         "tags": "old time radio"
       },
       {
-        "name": "Мелодия СПб",
-        "url": "http://stream.salyutfm.ru:4020/stream",
-        "bitrate": 128,
+        "name": "Радио Мелодия Воронеж 106.8 FM",
+        "url": "http://icecast.mediaalliance.cdnvideo.ru/mediaalliance",
+        "bitrate": 0,
         "codec": "MP3",
-        "favicon": "https://radio90s.ru/uploads/posts/2023-12/radio-melodija-spb-onlajn-logo1.webp",
-        "tags": "1950s, 1960s, 1970s, 1980s, ретро"
+        "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
+        "tags": "music, pop"
       },
       {
         "name": "Радиоканал Мелодия",
@@ -1865,7 +1873,7 @@
       }
     ],
     "homepage": "http://melodiafm.spb.ru/",
-    "favicon": "https://radio90s.ru/uploads/posts/2023-12/radio-melodija-spb-onlajn-logo1.webp",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
     "tags": "old time radio"
   },
   {
@@ -2128,8 +2136,8 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Breaks",
-        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
+        "name": "Радио Рекорд 2step",
+        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
@@ -2342,27 +2350,7 @@
   },
   {
     "name": "Радио Си",
-    "streams": [
-      {
-        "name": "Радио Си (Екатеринбург)",
-        "url": "https://online.radioc.ru/radioc_aacplus?v=1702736359326",
-        "bitrate": 64,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": ""
-      },
-      {
-        "name": "Радио СИ - 103.7 FM",
-        "url": "https://online.radioc.ru/radioc",
-        "bitrate": 128,
-        "codec": "MP3",
-        "favicon": "https://www.radioc.ru/online/logo.png",
-        "tags": ""
-      }
-    ],
-    "homepage": "https://m.radioc.ru/",
-    "favicon": "https://www.radioc.ru/online/logo.png",
-    "tags": ""
+    "streams": []
   },
   {
     "name": "Радио Сибирь",
@@ -2594,7 +2582,7 @@
       {
         "name": "Radio Chocolate",
         "url": "http://choco.hostingradio.ru:10010/fm",
-        "bitrate": 256,
+        "bitrate": 128,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2706,7 +2694,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "",
-    "tags": "rock - pop-rock"
+    "tags": "alternative, international music, modern rock, pop rock, rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -2802,7 +2790,19 @@
   },
   {
     "name": "Радио Z",
-    "streams": []
+    "streams": [
+      {
+        "name": "Z Fm",
+        "url": "https://node0.craftradio.ru:8000/193_CB039DF9",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "null",
+        "tags": "фронтовое радио"
+      }
+    ],
+    "homepage": "https://node0.craftradio.ru:8000/193_CB039DF9",
+    "favicon": "",
+    "tags": "фронтовое радио"
   },
   {
     "name": "Радио-3",
@@ -2920,14 +2920,6 @@
         "tags": "music, pop, russian music, russian pop"
       },
       {
-        "name": "Русское радио",
-        "url": "https://radio.promedia.ru/rr-simf",
-        "bitrate": 256,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": "pop"
-      },
-      {
         "name": "Русское Радио",
         "url": "https://rusradio.hostingradio.ru/rusradio128.mp3",
         "bitrate": 0,
@@ -2950,6 +2942,14 @@
         "codec": "AAC",
         "favicon": "https://i127.fastpic.org/big/2026/0207/da/623deac75bc3ac9920bb1a69fc1faeda.png",
         "tags": ""
+      },
+      {
+        "name": "Wow Русское",
+        "url": "https://stream.vyshka24.ru/wowrusskoe",
+        "bitrate": 192,
+        "codec": "MP3",
+        "favicon": "https://radio24.ru/upload/image/potoki/small/RM_24_krug_new_small.png",
+        "tags": "русское"
       }
     ],
     "homepage": "https://rusradio.ru/",
@@ -3285,6 +3285,14 @@
       },
       {
         "name": "DFM",
+        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "DFM",
         "url": "https://hls-01-dfm.hostingradio.ru/dfm/playlist.m3u8",
         "bitrate": 100,
         "codec": "AAC",
@@ -3364,14 +3372,6 @@
         "tags": "love radio, music, pop, tuapse"
       },
       {
-        "name": "Love Radio Симферополь 88.6 FM",
-        "url": "https://radio.promedia.ru/love-simf",
-        "bitrate": 256,
-        "codec": "MP3",
-        "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250125_114437214.jpg?alt=media&token=5803a766-8c4c-4232-8d8a-fdcacd131373",
-        "tags": "88_6, krym, love radio, music, pop"
-      },
-      {
         "name": "Radio Caprice - LOVE SONGS",
         "url": "http://213.141.131.10:8002/lovesongs",
         "bitrate": 48,
@@ -3389,7 +3389,7 @@
       }
     ],
     "homepage": "https://www.loveradio.ru/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250125_114437214.jpg?alt=media&token=5803a766-8c4c-4232-8d8a-fdcacd131373",
+    "favicon": "http://radcap.ru/graf2/radcaplogo.png",
     "tags": "classical"
   },
   {
@@ -3608,12 +3608,12 @@
         "tags": ""
       },
       {
-        "name": "Rock",
-        "url": "http://79.120.77.11:8000/rock",
+        "name": "J-Rock (Japanese Rock Music)",
+        "url": "http://79.111.119.111:8000/jrock",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
+        "favicon": "http://radcap.ru/apple-touch-icon.png",
+        "tags": "jrock"
       }
     ],
     "homepage": "http://www.rockfm.ru/",
