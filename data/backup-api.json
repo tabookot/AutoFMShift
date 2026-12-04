@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1796262587903,
+  "exportDate": 1796356832697,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -9005,12 +9005,6 @@
           "deletedAt": null
         },
         {
-          "name": "(ПЛАН) Радио Родных Дорог",
-          "freq": 89.8,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 90.6,
           "isDeleted": false,
@@ -9091,6 +9085,12 @@
         {
           "name": "Радио Рекорд / Вайгель (Голос)\nРадио Рекорд\nЕвропа Плюс",
           "freq": 96.5,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Родных Дорог",
+          "freq": 89.8,
           "isDeleted": false,
           "deletedAt": null
         },
