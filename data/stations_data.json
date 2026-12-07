@@ -1166,6 +1166,14 @@
         "tags": ""
       },
       {
+        "name": "Radio 7",
+        "url": "https://radio7server.streamr.ru:8040/radio7256.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://radio7.ru/favicon.png",
+        "tags": ""
+      },
+      {
         "name": "Radio 7 Tyumen",
         "url": "http://live.radio7.su:9000/radio7_128",
         "bitrate": 128,
@@ -1183,7 +1191,7 @@
       }
     ],
     "homepage": "https://radio7.ru/",
-    "favicon": "",
+    "favicon": "https://radio7.ru/favicon.png",
     "tags": ""
   },
   {
@@ -2128,16 +2136,16 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Complextro",
-        "url": "http://radiorecord.hostingradio.ru/complextro96.aacp",
+        "name": "Радио Рекорд Breaks",
+        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
         "bitrate": 0,
         "codec": "AAC",
-        "favicon": "",
+        "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Dancecore",
-        "url": "http://radiorecord.hostingradio.ru/dc96.aacp",
+        "name": "Радио Рекорд Christmas",
+        "url": "http://radiorecord.hostingradio.ru/christmas96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
@@ -2244,9 +2252,9 @@
         "tags": ""
       }
     ],
-    "homepage": "http://www.radiorus.ru/",
+    "homepage": "https://radiorus.ru/",
     "favicon": "https://vestiorel.ru/favicon.png",
-    "tags": "music, news, talk"
+    "tags": "news, talk"
   },
   {
     "name": "Радио Русские песни",
@@ -2350,10 +2358,18 @@
         "codec": "AAC",
         "favicon": "",
         "tags": ""
+      },
+      {
+        "name": "Радио СИ - 103.7 FM",
+        "url": "https://online.radioc.ru/radioc",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "https://www.radioc.ru/online/logo.png",
+        "tags": ""
       }
     ],
     "homepage": "https://m.radioc.ru/",
-    "favicon": "",
+    "favicon": "https://www.radioc.ru/online/logo.png",
     "tags": ""
   },
   {
@@ -2702,35 +2718,7 @@
   },
   {
     "name": "Радио Monte Carlo",
-    "streams": [
-      {
-        "name": "Monte Carlo",
-        "url": "https://hls-01-montecarlo.hostingradio.ru/montecarlo/playlist.m3u8",
-        "bitrate": 100,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": "easy-listening, lounge, pop"
-      },
-      {
-        "name": "Monte Carlo: Sweet",
-        "url": "http://montecarlo.hostingradio.ru/mcsweet96.aacp",
-        "bitrate": 96,
-        "codec": "AAC+",
-        "favicon": "https://montecarlo.ru/uploads/c3/bf/7f1e845364f1656b13c402e6e8ee.png",
-        "tags": ""
-      },
-      {
-        "name": "Monte Carlo Gold Collection",
-        "url": "https://montecarlo.hostingradio.ru/mcgold96.aacp",
-        "bitrate": 96,
-        "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
-      }
-    ],
-    "homepage": "https://montecarlo.ru/",
-    "favicon": "https://montecarlo.ru/uploads/c3/bf/7f1e845364f1656b13c402e6e8ee.png",
-    "tags": "easy-listening, lounge, pop"
+    "streams": []
   },
   {
     "name": "Радио № 1",
@@ -2794,19 +2782,7 @@
   },
   {
     "name": "Радио Z",
-    "streams": [
-      {
-        "name": "Z Fm",
-        "url": "https://node0.craftradio.ru:8000/193_CB039DF9",
-        "bitrate": 0,
-        "codec": "MP3",
-        "favicon": "null",
-        "tags": "фронтовое радио"
-      }
-    ],
-    "homepage": "https://node0.craftradio.ru:8000/193_CB039DF9",
-    "favicon": "",
-    "tags": "фронтовое радио"
+    "streams": []
   },
   {
     "name": "Радио-3",
