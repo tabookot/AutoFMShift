@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1796648003913,
+  "exportDate": 1796738534350,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -6178,12 +6178,6 @@
       "name": "Нальчик",
       "stations": [
         {
-          "name": "(ПЛАН) Радио Дача",
-          "freq": 92.1,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "(ПЛАН) Радио Родных Дорог",
           "freq": 96.2,
           "isDeleted": false,
@@ -6234,6 +6228,12 @@
         {
           "name": "Радио Вера / Архызский Лик",
           "freq": 104.4,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Дача",
+          "freq": 92.1,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -11653,12 +11653,6 @@
           "deletedAt": null
         },
         {
-          "name": "(ПЛАН) Радио Шансон",
-          "freq": 88,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 92.6,
           "isDeleted": false,
@@ -11781,6 +11775,12 @@
         {
           "name": "Радио России / ГТРК Южный Урал",
           "freq": 97.8,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Шансон",
+          "freq": 88,
           "isDeleted": false,
           "deletedAt": null
         },
