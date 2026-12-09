@@ -1758,11 +1758,83 @@
   },
   {
     "name": "Радио Маяк",
-    "streams": []
+    "streams": [
+      {
+        "name": "Радио Маяк (Radio Mayak)",
+        "url": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+        "bitrate": 192,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": "music, news, talk"
+      },
+      {
+        "name": "Радио Маяк Кострома 100.9 FM",
+        "url": "http://46.42.5.109:8003/",
+        "bitrate": 64,
+        "codec": "MP3",
+        "favicon": "null",
+        "tags": "music, news, politics, radio mayak, talk"
+      },
+      {
+        "name": "Маяк (Кузбасс)",
+        "url": "http://212.75.194.94:8000/KemMayakFM",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "https://vesti42.ru/wp-content/uploads/2021/02/cropped-favicon-180x180.png",
+        "tags": "музыка, новости"
+      },
+      {
+        "name": "Радио \"Маяк\"",
+        "url": "https://icecast-vgtrk.cdnvideo.ru/mayakfm",
+        "bitrate": 320,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "Старый Маяк",
+        "url": "https://yacht-radio.lv:1175/stream",
+        "bitrate": 320,
+        "codec": "MP3",
+        "favicon": "https://i.etsystatic.com/34399975/r/il/46739a/5733038281/il_fullxfull.5733038281_i9e4.jpg",
+        "tags": "ретро"
+      }
+    ],
+    "homepage": "http://vesti42.ru/",
+    "favicon": "https://vesti42.ru/wp-content/uploads/2021/02/cropped-favicon-180x180.png",
+    "tags": "музыка, новости"
   },
   {
     "name": "Радио Мегаполис",
-    "streams": []
+    "streams": [
+      {
+        "name": "Радио МЕГАПОЛИС",
+        "url": "http://online.radio-megapolis.ru:8000/megapolis",
+        "bitrate": 64,
+        "codec": "AAC+",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "радио МЕГАПОЛИС 128 kb/s",
+        "url": "http://online.radio-megapolis.ru:8000/megapolis_mp3",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "https://cdn-profiles.tunein.com/s11094/logog.jpg",
+        "tags": "pop"
+      },
+      {
+        "name": "Радио Мегаполис Самара 103.6 FM",
+        "url": "http://online2.radio-megapolis.ru:8000/megapolis",
+        "bitrate": 64,
+        "codec": "AAC+",
+        "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241004_225518367.jpg?alt=media&token=6c2bed2c-9677-410f-a70d-07ebd706821a",
+        "tags": "music, pop"
+      }
+    ],
+    "homepage": "https://www.radio-megapolis.ru/",
+    "favicon": "https://cdn-profiles.tunein.com/s11094/logog.jpg",
+    "tags": ""
   },
   {
     "name": "Радио Мелодия",
@@ -2056,20 +2128,20 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Breaks",
-        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
+        "name": "Радио Рекорд 2step",
+        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
         "tags": ""
       },
       {
-        "name": "РАДИО РЕКОРД 256k",
-        "url": "http://radiorecord.hostingradio.ru/rr_spb",
-        "bitrate": 320,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": "rap"
+        "name": "Радио Рекорд Breaks",
+        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
+        "tags": ""
       }
     ],
     "homepage": "http://radiorecord.ru/",
@@ -2270,7 +2342,27 @@
   },
   {
     "name": "Радио Си",
-    "streams": []
+    "streams": [
+      {
+        "name": "Радио Си (Екатеринбург)",
+        "url": "https://online.radioc.ru/radioc_aacplus?v=1702736359326",
+        "bitrate": 64,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "Радио СИ - 103.7 FM",
+        "url": "https://online.radioc.ru/radioc",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "https://www.radioc.ru/online/logo.png",
+        "tags": ""
+      }
+    ],
+    "homepage": "https://m.radioc.ru/",
+    "favicon": "https://www.radioc.ru/online/logo.png",
+    "tags": ""
   },
   {
     "name": "Радио Сибирь",
@@ -3146,19 +3238,7 @@
   },
   {
     "name": "Business FM",
-    "streams": [
-      {
-        "name": "Бизнес FM —  Business Fm (Moscow)",
-        "url": "https://bfm.hostingradio.ru/bfm256.mp3?radiostatistica=bfmru",
-        "bitrate": 256,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": "news"
-      }
-    ],
-    "homepage": "https://www.bfm.ru/",
-    "favicon": "",
-    "tags": "news"
+    "streams": []
   },
   {
     "name": "Comedy Radio",
@@ -3496,11 +3576,11 @@
     "name": "Rock FM",
     "streams": [
       {
-        "name": "Rock FM",
-        "url": "http://nashe2.hostingradio.ru/rock-128.mp3",
+        "name": "ROCK FM",
+        "url": "http://nashe1.hostingradio.ru/rock-128.mp3",
         "bitrate": 0,
         "codec": "MP3",
-        "favicon": "",
+        "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
         "tags": ""
       },
       {
@@ -3512,12 +3592,12 @@
         "tags": ""
       },
       {
-        "name": "Folk Rock",
-        "url": "http://79.111.14.76:8000/folkrock",
+        "name": "Glam Rock / Metal - Caprice Radio",
+        "url": "http://79.120.39.202:8000/glam",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
+        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
+        "tags": "glam metal, glam rock"
       },
       {
         "name": "Acoustic Rock Radio",
@@ -3528,8 +3608,8 @@
         "tags": "accordion, acoustic, acoustic rock, autor-interprete, cantautor"
       }
     ],
-    "homepage": "https://www.rockfm.ru/",
-    "favicon": "https://www.rockfm.ru/favicons/apple-touch-icon.png",
+    "homepage": "http://www.rockfm.ru/",
+    "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
     "tags": ""
   },
   {
