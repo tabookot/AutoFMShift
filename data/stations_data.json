@@ -1166,6 +1166,14 @@
         "tags": ""
       },
       {
+        "name": "Radio 7",
+        "url": "https://radio7server.streamr.ru:8040/radio7256.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://radio7.ru/favicon.png",
+        "tags": ""
+      },
+      {
         "name": "Radio 7 Moscow",
         "url": "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
         "bitrate": 320,
@@ -1183,7 +1191,7 @@
       }
     ],
     "homepage": "https://radio7.ru/",
-    "favicon": "",
+    "favicon": "https://radio7.ru/favicon.png",
     "tags": ""
   },
   {
@@ -2128,20 +2136,20 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд 2step",
-        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
-        "tags": ""
-      },
-      {
         "name": "Радио Рекорд Breaks",
         "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
         "tags": ""
+      },
+      {
+        "name": "РАДИО РЕКОРД 256k",
+        "url": "http://radiorecord.hostingradio.ru/rr_spb",
+        "bitrate": 320,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": "rap"
       }
     ],
     "homepage": "http://radiorecord.ru/",
@@ -2706,7 +2714,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-    "tags": "alternative, international music, modern rock, pop rock, rock"
+    "tags": "rock - pop-rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -3238,7 +3246,19 @@
   },
   {
     "name": "Business FM",
-    "streams": []
+    "streams": [
+      {
+        "name": "Бизнес FM —  Business Fm (Moscow)",
+        "url": "https://bfm.hostingradio.ru/bfm256.mp3?radiostatistica=bfmru",
+        "bitrate": 256,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": "news"
+      }
+    ],
+    "homepage": "https://www.bfm.ru/",
+    "favicon": "",
+    "tags": "news"
   },
   {
     "name": "Comedy Radio",
@@ -3576,11 +3596,11 @@
     "name": "Rock FM",
     "streams": [
       {
-        "name": "ROCK FM",
-        "url": "http://nashe1.hostingradio.ru/rock-128.mp3",
+        "name": "Rock FM",
+        "url": "http://nashe2.hostingradio.ru/rock-128.mp3",
         "bitrate": 0,
         "codec": "MP3",
-        "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
+        "favicon": "",
         "tags": ""
       },
       {
@@ -3592,12 +3612,12 @@
         "tags": ""
       },
       {
-        "name": "Glam Rock / Metal - Caprice Radio",
-        "url": "http://79.120.39.202:8000/glam",
+        "name": "Folk Rock",
+        "url": "http://79.111.14.76:8000/folkrock",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
-        "tags": "glam metal, glam rock"
+        "favicon": "",
+        "tags": ""
       },
       {
         "name": "Acoustic Rock Radio",
@@ -3608,8 +3628,8 @@
         "tags": "accordion, acoustic, acoustic rock, autor-interprete, cantautor"
       }
     ],
-    "homepage": "http://www.rockfm.ru/",
-    "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
+    "homepage": "https://www.rockfm.ru/",
+    "favicon": "https://www.rockfm.ru/favicons/apple-touch-icon.png",
     "tags": ""
   },
   {

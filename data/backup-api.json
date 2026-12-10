@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1796832445341,
+  "exportDate": 1796925134056,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -4903,7 +4903,7 @@
           "deletedAt": null
         },
         {
-          "name": "Наше радио",
+          "name": "Наше радио / (ПЛАН) Радио Sputnik",
           "freq": 96,
           "isDeleted": false,
           "deletedAt": null
