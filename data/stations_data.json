@@ -685,7 +685,7 @@
       {
         "name": "Маруся ФМ",
         "url": "https://radio-holding.ru:9433/marusya_default",
-        "bitrate": 128,
+        "bitrate": 96,
         "codec": "MP3",
         "favicon": "https://top-radio.ru/assets/image/radio/180/marusyafm.png",
         "tags": ""
@@ -1166,12 +1166,12 @@
         "tags": ""
       },
       {
-        "name": "Radio 7",
-        "url": "https://radio7server.streamr.ru:8040/radio7256.mp3",
-        "bitrate": 0,
+        "name": "Radio 7 Tyumen",
+        "url": "http://live.radio7.su:9000/radio7_128",
+        "bitrate": 128,
         "codec": "MP3",
-        "favicon": "https://radio7.ru/favicon.png",
-        "tags": ""
+        "favicon": "",
+        "tags": "hits, pop"
       },
       {
         "name": "Radio 7 Moscow",
@@ -1180,18 +1180,10 @@
         "codec": "MP3",
         "favicon": "",
         "tags": "hits, russian hits"
-      },
-      {
-        "name": "Авторадио 107.7 FM",
-        "url": "https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": ""
       }
     ],
     "homepage": "https://radio7.ru/",
-    "favicon": "https://radio7.ru/favicon.png",
+    "favicon": "",
     "tags": ""
   },
   {
@@ -1894,7 +1886,7 @@
       {
         "name": "Радио МИР",
         "url": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
-        "bitrate": 346,
+        "bitrate": 342,
         "codec": "AAC+",
         "favicon": "https://i.ibb.co/ygdPW3d/image.png",
         "tags": "music, wapmahka, музыка, новости, разговорное"
@@ -2402,7 +2394,7 @@
       {
         "name": "Радио Спутник",
         "url": "https://icecast-rian.cdnvideo.ru/voicerus",
-        "bitrate": 128,
+        "bitrate": 256,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2866,7 +2858,7 @@
       {
         "name": " Комета - Ретро",
         "url": "https://listen8.myradio24.com/8415",
-        "bitrate": 320,
+        "bitrate": 160,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -3120,7 +3112,7 @@
         "tags": "поп-музыка"
       }
     ],
-    "homepage": "https://wwv.zvuch.com/radio-online/ulyanovsk-fm",
+    "homepage": "https://ruradio.net/ulyanovsk/ulyanovsk-fm-1042-fm-gFeVDpD3oe",
     "favicon": "https://ruradio.net/api/img/w150/f7/f77c947c874ac7de2aa19b337a758469.jpeg",
     "tags": "поп-музыка"
   },
