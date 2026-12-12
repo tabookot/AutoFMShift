@@ -572,7 +572,7 @@
     "streams": [
       {
         "name": "КРАСНОЯРСК FM",
-        "url": "https://stream1.krasnoyarskfm.ru/krasnoyarskfm_mp3",
+        "url": "https://stream2.krasnoyarskfm.ru/krasnoyarskfm_mp3",
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "null",
@@ -1166,20 +1166,20 @@
         "tags": ""
       },
       {
-        "name": "Radio 7 Tyumen",
-        "url": "http://live.radio7.su:9000/radio7_128",
-        "bitrate": 128,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": "hits, pop"
-      },
-      {
         "name": "Radio 7 Moscow",
         "url": "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
         "bitrate": 320,
         "codec": "MP3",
         "favicon": "",
         "tags": "hits, russian hits"
+      },
+      {
+        "name": "Авторадио 107.7 FM",
+        "url": "https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
       }
     ],
     "homepage": "https://radio7.ru/",
@@ -1878,7 +1878,7 @@
       {
         "name": "Радио Мир (Барнаул)",
         "url": "https://icecast-mirtv.cdnvideo.ru/radio_mir4_256",
-        "bitrate": 372,
+        "bitrate": 328,
         "codec": "AAC+",
         "favicon": "",
         "tags": "barnaul, music, wapmahka, барнаул, местные новости"
@@ -2450,7 +2450,7 @@
       {
         "name": "Радио Трансмит",
         "url": "https://radio.transmit.ru/listen/transmit/transmit_128.mp3",
-        "bitrate": 192,
+        "bitrate": 128,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -3488,14 +3488,6 @@
     "name": "Radio Record",
     "streams": [
       {
-        "name": "Radio Record (via Marseille)",
-        "url": "https://ijackkos.duckdns.org/radio-record",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "https://www.radiorecord.ru/icons/apple-touch-icon.png",
-        "tags": "dance, electronic, pop"
-      },
-      {
         "name": "Radio Record Ambient",
         "url": "http://radiorecord.hostingradio.ru/ambient96.aacp",
         "bitrate": 0,
@@ -3526,11 +3518,19 @@
         "codec": "MP3",
         "favicon": "https://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
         "tags": "electronic"
+      },
+      {
+        "name": "Radio Record Breaks",
+        "url": "https://radiorecord.hostingradio.ru/brks96.aacp",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": "electronic"
       }
     ],
-    "homepage": "https://www.radiorecord.ru/",
-    "favicon": "https://www.radiorecord.ru/icons/apple-touch-icon.png",
-    "tags": "dance, electronic, pop"
+    "homepage": "https://www.radiorecord.fm/m3u/rr320-28kbps.m3u",
+    "favicon": "https://cdn-profiles.tunein.com/s309967/images/logod.jpg?t=1",
+    "tags": "christmas"
   },
   {
     "name": "Relax FM",
@@ -3604,12 +3604,12 @@
         "tags": ""
       },
       {
-        "name": "Folk Rock",
-        "url": "http://79.111.14.76:8000/folkrock",
+        "name": "J-Rock (Japanese Rock Music)",
+        "url": "http://79.111.119.111:8000/jrock",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
+        "favicon": "http://radcap.ru/apple-touch-icon.png",
+        "tags": "jrock"
       },
       {
         "name": "Acoustic Rock Radio",
