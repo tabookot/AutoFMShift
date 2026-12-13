@@ -1886,8 +1886,8 @@
       {
         "name": "Радио МИР",
         "url": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
-        "bitrate": 342,
-        "codec": "AAC+",
+        "bitrate": 320,
+        "codec": "MP3",
         "favicon": "https://i.ibb.co/ygdPW3d/image.png",
         "tags": "music, wapmahka, музыка, новости, разговорное"
       },
@@ -3449,7 +3449,7 @@
       },
       {
         "name": "Power Hit (Мурманск)",
-        "url": "https://radio.dline-media.com/powerhit128",
+        "url": "https://drh-node-01.dline-media.com/powerhit128",
         "bitrate": 128,
         "codec": "AAC",
         "favicon": "https://phr.ru/templates/PHR/images/logo.png",
