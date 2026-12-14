@@ -1233,7 +1233,7 @@
     "streams": [
       {
         "name": "радио АЛЬФА",
-        "url": "https://stream2.alfafm.ru/alfa_mp3",
+        "url": "https://stream1.alfafm.ru/alfa_mp3",
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://www.alfafm.ru/favicon.ico",
@@ -2136,12 +2136,12 @@
         "tags": ""
       },
       {
-        "name": "РАДИО РЕКОРД 256k",
-        "url": "http://radiorecord.hostingradio.ru/rr_spb",
-        "bitrate": 320,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": "rap"
+        "name": "Радио Рекорд Christmas",
+        "url": "http://radiorecord.hostingradio.ru/christmas96.aacp",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
+        "tags": ""
       }
     ],
     "homepage": "http://radiorecord.ru/",
@@ -2706,7 +2706,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-    "tags": "rock - pop-rock"
+    "tags": "alternative, international music, modern rock, pop rock, rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -3112,7 +3112,7 @@
         "tags": "поп-музыка"
       }
     ],
-    "homepage": "https://ruradio.net/ulyanovsk/ulyanovsk-fm-1042-fm-gFeVDpD3oe",
+    "homepage": "https://wwv.zvuch.com/radio-online/ulyanovsk-fm",
     "favicon": "https://ruradio.net/api/img/w150/f7/f77c947c874ac7de2aa19b337a758469.jpeg",
     "tags": "поп-музыка"
   },
@@ -3604,12 +3604,12 @@
         "tags": ""
       },
       {
-        "name": "J-Rock (Japanese Rock Music)",
-        "url": "http://79.111.119.111:8000/jrock",
+        "name": "Glam Rock / Metal - Caprice Radio",
+        "url": "http://79.120.39.202:8000/glam",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "http://radcap.ru/apple-touch-icon.png",
-        "tags": "jrock"
+        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
+        "tags": "glam metal, glam rock"
       },
       {
         "name": "Acoustic Rock Radio",
