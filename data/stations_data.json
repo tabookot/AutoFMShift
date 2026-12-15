@@ -572,7 +572,7 @@
     "streams": [
       {
         "name": "КРАСНОЯРСК FM",
-        "url": "https://stream2.krasnoyarskfm.ru/krasnoyarskfm_mp3",
+        "url": "https://online.krasnoyarskfm.ru/krasnoyarskfm_mp3",
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "null",
@@ -1233,7 +1233,7 @@
     "streams": [
       {
         "name": "радио АЛЬФА",
-        "url": "https://stream1.alfafm.ru/alfa_mp3",
+        "url": "https://online.alfafm.ru/alfa_mp3",
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://www.alfafm.ru/favicon.ico",
@@ -1886,8 +1886,8 @@
       {
         "name": "Радио МИР",
         "url": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
-        "bitrate": 320,
-        "codec": "MP3",
+        "bitrate": 342,
+        "codec": "AAC+",
         "favicon": "https://i.ibb.co/ygdPW3d/image.png",
         "tags": "music, wapmahka, музыка, новости, разговорное"
       },
@@ -2136,12 +2136,12 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Christmas",
-        "url": "http://radiorecord.hostingradio.ru/christmas96.aacp",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
-        "tags": ""
+        "name": "РАДИО РЕКОРД 256k",
+        "url": "http://radiorecord.hostingradio.ru/rr_spb",
+        "bitrate": 320,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": "rap"
       }
     ],
     "homepage": "http://radiorecord.ru/",
@@ -2706,7 +2706,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-    "tags": "alternative, international music, modern rock, pop rock, rock"
+    "tags": "rock - pop-rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -2893,7 +2893,7 @@
       },
       {
         "name": "ГУСЬ.Рок",
-        "url": "https://stream3.radiogoose.ru/listen/rock/play",
+        "url": "https://stream.radiogoose.ru/listen/rock/play",
         "bitrate": 128,
         "codec": "AAC",
         "favicon": "https://radiogoose.ru/res/logo/rock.png",
@@ -3449,7 +3449,7 @@
       },
       {
         "name": "Power Hit (Мурманск)",
-        "url": "https://drh-node-01.dline-media.com/powerhit128",
+        "url": "https://radio.dline-media.com/powerhit128",
         "bitrate": 128,
         "codec": "AAC",
         "favicon": "https://phr.ru/templates/PHR/images/logo.png",
