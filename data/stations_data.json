@@ -352,7 +352,7 @@
     "streams": [
       {
         "name": "Динамит FM",
-        "url": "http://listen7.myradio24.com/76923",
+        "url": "https://s.fmplay.ru/abc3ba94",
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "https://pcradio.ru/images/stations/62e280c32067d.jpg",
@@ -791,7 +791,7 @@
     "streams": [
       {
         "name": "Калинов Мост",
-        "url": "https://stream03.pcradio.app/Kalinov_most-hi",
+        "url": "https://stream.pcradio.ru/Kalinov_most-hi",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "null",
@@ -3158,8 +3158,8 @@
       {
         "name": "Ретро Хит",
         "url": "https://retro.volna.top/Retro",
-        "bitrate": 128,
-        "codec": "MP3",
+        "bitrate": 48,
+        "codec": "AAC",
         "favicon": "",
         "tags": "misc"
       }
