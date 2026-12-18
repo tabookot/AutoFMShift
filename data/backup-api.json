@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1797499492074,
+  "exportDate": 1797585453075,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -4909,7 +4909,7 @@
           "deletedAt": null
         },
         {
-          "name": "Новое радио",
+          "name": "Новое Радио",
           "freq": 92.1,
           "isDeleted": false,
           "deletedAt": null
@@ -4965,6 +4965,12 @@
         {
           "name": "Радио Энерджи (NRG)",
           "freq": 104.6,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Sputnik / Радио Sputnik Курск",
+          "freq": 96,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12572,6 +12578,12 @@
       "type": "station",
       "city": "Владимир",
       "name": "план Регион-Медиа",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Курск",
+      "name": "Наше радио / (ПЛАН) Радио Sputnik",
       "reason": "glitch_protect"
     },
     {
