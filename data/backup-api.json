@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1797585453075,
+  "exportDate": 1797670714666,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -2549,6 +2549,12 @@
         {
           "name": "Радио Шансон",
           "freq": 103.2,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Шоколад",
+          "freq": 91.9,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -6018,6 +6024,12 @@
           "deletedAt": null
         },
         {
+          "name": "Радио Рекорд",
+          "freq": 102,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
           "name": "Радио России / ГТРК Мурман",
           "freq": 107.4,
           "isDeleted": false,
@@ -6780,12 +6792,6 @@
       "name": "Омск",
       "stations": [
         {
-          "name": "(ПЛАН) Радио Sputnik",
-          "freq": 98.5,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 107.8,
           "isDeleted": false,
@@ -6914,6 +6920,12 @@
         {
           "name": "Радио MAXIMUM",
           "freq": 105,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Sputnik",
+          "freq": 98.5,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12606,6 +12618,12 @@
     },
     {
       "type": "station",
+      "city": "Мурманск",
+      "name": "Радио Record",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
       "city": "Псков",
       "name": "Радио Энерджи (NRG)",
       "reason": "glitch_protect"
@@ -12626,6 +12644,12 @@
       "type": "station",
       "city": "Уфа",
       "name": "Радио КП",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Екатеринбург",
+      "name": "Радио Chocolate",
       "reason": "glitch_protect"
     },
     {
