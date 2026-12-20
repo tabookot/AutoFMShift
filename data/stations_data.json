@@ -341,19 +341,7 @@
   },
   {
     "name": "Динамит FM",
-    "streams": [
-      {
-        "name": "Динамит FM",
-        "url": "https://s.fmplay.ru/abc3ba94",
-        "bitrate": 256,
-        "codec": "MP3",
-        "favicon": "https://pcradio.ru/images/stations/62e280c32067d.jpg",
-        "tags": "00s, танцевальная"
-      }
-    ],
-    "homepage": "https://pcradio.ru/radio/dinamit-fm",
-    "favicon": "https://pcradio.ru/images/stations/62e280c32067d.jpg",
-    "tags": "00s, танцевальная"
+    "streams": []
   },
   {
     "name": "Диполь FM",
@@ -1854,7 +1842,7 @@
       {
         "name": "Радио Мир (Барнаул)",
         "url": "https://icecast-mirtv.cdnvideo.ru/radio_mir4_256",
-        "bitrate": 328,
+        "bitrate": 325,
         "codec": "AAC+",
         "favicon": "",
         "tags": "barnaul, music, wapmahka, барнаул, местные новости"
@@ -1970,7 +1958,7 @@
       {
         "name": "Радио Ностальжи Россия",
         "url": "https://listen7.myradio24.com/alexx333",
-        "bitrate": 320,
+        "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://sun9-27.userapi.com/impf/c841322/v841322516/5f256/VE9h-yZqVmE.jpg?size=478x477&quality=96&sign=7e93962ff9959abc16c587e11ff34a34&type=album",
         "tags": "70s, 80s, 90s, nostalgie"
@@ -2104,8 +2092,8 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Breaks",
-        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
+        "name": "Радио Рекорд 2step",
+        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
@@ -2802,7 +2790,7 @@
       {
         "name": " Комета - Ретро",
         "url": "https://listen8.myradio24.com/8415",
-        "bitrate": 160,
+        "bitrate": 320,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -3241,14 +3229,6 @@
       },
       {
         "name": "DFM",
-        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": ""
-      },
-      {
-        "name": "DFM",
         "url": "https://hls-01-dfm.hostingradio.ru/dfm/playlist.m3u8",
         "bitrate": 100,
         "codec": "AAC",
@@ -3259,7 +3239,7 @@
         "name": "DFM - Chill",
         "url": "https://dfm-dfmchill.hostingradio.ru/dfmchill96.aacp",
         "bitrate": 96,
-        "codec": "AAC+",
+        "codec": "AAC",
         "favicon": "https://dfm.ru/uploads/favicon.ico",
         "tags": "ambient, chill, relax, relaxation music"
       },
@@ -3533,6 +3513,14 @@
     "streams": [
       {
         "name": "Rock FM",
+        "url": "http://nashe.streamr.ru/rock-128.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+        "tags": "russian rock"
+      },
+      {
+        "name": "Rock FM",
         "url": "http://nashe2.hostingradio.ru/rock-128.mp3",
         "bitrate": 0,
         "codec": "MP3",
@@ -3548,12 +3536,12 @@
         "tags": ""
       },
       {
-        "name": "Folk Rock",
-        "url": "http://79.111.14.76:8000/folkrock",
+        "name": "Glam Rock / Metal - Caprice Radio",
+        "url": "http://79.120.39.202:8000/glam",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
+        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
+        "tags": "glam metal, glam rock"
       },
       {
         "name": "Acoustic Rock Radio",
@@ -3565,8 +3553,8 @@
       }
     ],
     "homepage": "https://www.rockfm.ru/",
-    "favicon": "https://www.rockfm.ru/favicons/apple-touch-icon.png",
-    "tags": ""
+    "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+    "tags": "russian rock"
   },
   {
     "name": "Royal Radio",
