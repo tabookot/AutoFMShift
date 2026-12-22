@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1797848100381,
+  "exportDate": 1797933395045,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -9978,7 +9978,7 @@
           "deletedAt": null
         },
         {
-          "name": "Радио Энерджи (NRG)",
+          "name": "Радио Энерджи (NRG) / (ПЛАН) Радио Ваня",
           "freq": 101.8,
           "isDeleted": false,
           "deletedAt": null
