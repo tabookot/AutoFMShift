@@ -20955,10 +20955,239 @@
           "reason": "glitch_protect"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-23T09:44:52.045Z",
+      "status": "success",
+      "requiresAttention": false,
+      "attentionReasons": [],
+      "changes": {
+        "cities": {
+          "new": [],
+          "deleted": [],
+          "renamed": []
+        },
+        "stations": {
+          "new": [
+            {
+              "city": "Краснодар",
+              "name": "? (Вещало на 104,1)"
+            },
+            {
+              "city": "Курск",
+              "name": "(ПЛАН) Радио Звезда"
+            },
+            {
+              "city": "Курск",
+              "name": "Радио Sputnik / Радио Sputnik Курск"
+            },
+            {
+              "city": "Липецк",
+              "name": "(ПЛАН) Радио Дача"
+            },
+            {
+              "city": "Липецк",
+              "name": "Радио Вера"
+            },
+            {
+              "city": "Мурманск",
+              "name": "&#160;"
+            },
+            {
+              "city": "Салехард",
+              "name": "Радио Радио"
+            },
+            {
+              "city": "Ханты-Мансийск",
+              "name": "Радио Радио"
+            }
+          ],
+          "deleted": [
+            {
+              "city": "Краснодар",
+              "name": "? (Вещало на 104,1)"
+            },
+            {
+              "city": "Мурманск",
+              "name": "&#160;"
+            },
+            {
+              "city": "Салехард",
+              "name": "Радио Радио"
+            },
+            {
+              "city": "Ханты-Мансийск",
+              "name": "Радио Радио"
+            }
+          ],
+          "renamed": [],
+          "frequency_migrated": [
+            {
+              "city": "Курск",
+              "name": "(ПЛАН) Радио Sputnik",
+              "oldFreq": 96,
+              "newFreq": 87.9
+            },
+            {
+              "city": "Липецк",
+              "name": "(ПЛАН) Радио Вера",
+              "oldFreq": 97.9,
+              "newFreq": 97.1
+            }
+          ]
+        }
+      },
+      "radioBrowser": {
+        "new": 0,
+        "changed": 4,
+        "deleted": 0,
+        "streamsAdded": 0,
+        "streamsRemoved": 4,
+        "changedStations": [
+          {
+            "name": "Радио Прибой",
+            "changes": [
+              "homepage"
+            ]
+          },
+          {
+            "name": "Радио Си",
+            "changes": [
+              "homepage",
+              "favicon",
+              "streams (-2)"
+            ]
+          },
+          {
+            "name": "DFM",
+            "changes": [
+              "streams (-1)"
+            ]
+          },
+          {
+            "name": "Rock FM",
+            "changes": [
+              "favicon",
+              "tags",
+              "streams (-1)"
+            ]
+          }
+        ]
+      },
+      "restored": [
+        {
+          "type": "station",
+          "city": "Владимир",
+          "name": "Маруся ФМ",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Владимир",
+          "name": "план Регион-Медиа",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Курск",
+          "name": "Наше радио / (ПЛАН) Радио Sputnik",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тверь",
+          "name": "Пилот Радио\nМ-Радио",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "(ПЛАН) Like FM",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "&#160;",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "Радио Record",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Псков",
+          "name": "Радио Энерджи (NRG)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Астрахань",
+          "name": "Радио Родных Дорог / (ПЛАН) Like FM",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Уфа",
+          "name": "Радио 1-й Канал",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Уфа",
+          "name": "Радио КП",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радио Chocolate",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радиопедия:Черновик/Радио Лето",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радиопедия:Черновик/Радио Спутник (Екатеринбург)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тюмень",
+          "name": "Радиопедия:Черновик/Радио Семёрка",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тюмень",
+          "name": "Relax FM (Россия)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Барнаул",
+          "name": "Рок Радио",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Улан-Удэ",
+          "name": "Радио МСМ",
+          "reason": "glitch_protect"
+        }
+      ]
     }
   ],
   "lastRun": {
-    "timestamp": "2026-12-22T09:59:02.819Z",
+    "timestamp": "2026-12-23T09:44:52.045Z",
     "status": "success",
     "recorded": true
   }

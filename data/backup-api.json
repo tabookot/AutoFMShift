@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1797933395045,
+  "exportDate": 1798018957378,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -4873,6 +4873,18 @@
       "name": "Курск",
       "stations": [
         {
+          "name": "(ПЛАН) Радио Звезда",
+          "freq": 91.2,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "(ПЛАН) Радио Sputnik",
+          "freq": 87.9,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
           "name": "Вести FM",
           "freq": 102.9,
           "isDeleted": false,
@@ -5086,6 +5098,18 @@
     "липецк": {
       "name": "Липецк",
       "stations": [
+        {
+          "name": "(ПЛАН) Радио Вера",
+          "freq": 97.1,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "(ПЛАН) Радио Дача",
+          "freq": 93.7,
+          "isDeleted": false,
+          "deletedAt": null
+        },
         {
           "name": "Вести FM",
           "freq": 90.3,
