@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798018957378,
+  "exportDate": 1798106283824,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -5570,7 +5570,7 @@
           "deletedAt": null
         },
         {
-          "name": "Радио Шансон",
+          "name": "Радио Шансон / (ПЛАН) Like FM",
           "freq": 103.7,
           "isDeleted": false,
           "deletedAt": null

@@ -24,7 +24,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "classic hits, hits, pop, top40"
+        "tags": "classic hits, hits, pop, top 40"
       },
       {
         "name": "Старое радио - Old Radio 32",
@@ -37,7 +37,7 @@
     ],
     "homepage": "https://32radio.ru/",
     "favicon": "http://www.staroeradio.ru/i/bg7-ap-arrow.jpg",
-    "tags": "classic hits, hits, pop, top40"
+    "tags": "classic hits, hits, pop, top 40"
   },
   {
     "name": "Авторадио",
@@ -636,12 +636,12 @@
         "bitrate": 64,
         "codec": "AAC+",
         "favicon": "",
-        "tags": "religion"
+        "tags": "religious"
       }
     ],
     "homepage": "http://www.radiomaria.ru/",
     "favicon": "",
-    "tags": "religion"
+    "tags": "religious"
   },
   {
     "name": "Маруся ФМ",
@@ -751,12 +751,12 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://capitalfm.moscow/img/favicon.ico",
-        "tags": "pop, pop music"
+        "tags": "pop"
       }
     ],
     "homepage": "https://capitalfm.moscow/",
     "favicon": "https://capitalfm.moscow/img/favicon.ico",
-    "tags": "pop, pop music"
+    "tags": "pop"
   },
   {
     "name": "Мост Радио",
@@ -1119,12 +1119,12 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "pop-music"
+        "tags": "pop"
       }
     ],
     "homepage": "http://xn--54-6kcqu0bk.xn--p1ai/",
     "favicon": "",
-    "tags": "pop-music"
+    "tags": "pop"
   },
   {
     "name": "Радио 7",
@@ -1321,7 +1321,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "música pop"
+        "tags": "pop"
       }
     ],
     "homepage": "http://www.radiovanya.ru/",
@@ -1958,15 +1958,15 @@
       {
         "name": "Радио Ностальжи Россия",
         "url": "https://listen7.myradio24.com/alexx333",
-        "bitrate": 320,
+        "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://sun9-27.userapi.com/impf/c841322/v841322516/5f256/VE9h-yZqVmE.jpg?size=478x477&quality=96&sign=7e93962ff9959abc16c587e11ff34a34&type=album",
-        "tags": "70s, 80s, 90s, nostalgie"
+        "tags": "1970s, 1980s, 1990s, nostalgie"
       }
     ],
     "homepage": "https://myradio24.com/alexx333",
     "favicon": "https://sun9-27.userapi.com/impf/c841322/v841322516/5f256/VE9h-yZqVmE.jpg?size=478x477&quality=96&sign=7e93962ff9959abc16c587e11ff34a34&type=album",
-    "tags": "70s, 80s, 90s, nostalgie"
+    "tags": "1970s, 1980s, 1990s, nostalgie"
   },
   {
     "name": "Радио Образ",
@@ -2036,7 +2036,7 @@
         "tags": "folk"
       }
     ],
-    "homepage": "https://vobook.ru/http://77.232.167.247:1007/admin",
+    "homepage": "https://www.radiopriboy.ru/",
     "favicon": "",
     "tags": "folk"
   },
@@ -2092,8 +2092,8 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд Breaks",
-        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
+        "name": "Радио Рекорд 2step",
+        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
@@ -2306,7 +2306,27 @@
   },
   {
     "name": "Радио Си",
-    "streams": []
+    "streams": [
+      {
+        "name": "Радио Си (Екатеринбург)",
+        "url": "https://online.radioc.ru/radioc_aacplus?v=1702736359326",
+        "bitrate": 64,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "Радио СИ - 103.7 FM",
+        "url": "https://online.radioc.ru/radioc",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "https://www.radioc.ru/online/logo.png",
+        "tags": ""
+      }
+    ],
+    "homepage": "https://m.radioc.ru/",
+    "favicon": "https://www.radioc.ru/online/logo.png",
+    "tags": ""
   },
   {
     "name": "Радио Сибирь",
@@ -2513,7 +2533,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241006_225416953.jpg?alt=media&token=8ba3f312-8064-4027-80c6-ada044f84158",
-        "tags": "pop music"
+        "tags": "pop"
       },
       {
         "name": "Юнитон",
@@ -2629,7 +2649,7 @@
         "bitrate": 100,
         "codec": "AAC",
         "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-        "tags": "90s, britpop, covers, emo, grunge"
+        "tags": "1990s, britpop, covers, emo, grunge"
       },
       {
         "name": "Radio Maximum",
@@ -2782,15 +2802,15 @@
       {
         "name": "РЕТРО РАДИО",
         "url": "https://listen2.myradio24.com/1458",
-        "bitrate": 128,
-        "codec": "MP3",
+        "bitrate": 47,
+        "codec": "AAC",
         "favicon": "https://avatars.mds.yandex.net/i?id=7df3e3fb1933f8fad169d85bc0b140367eb78d2c-12391223-images-thumbs&n=33&h=216&ref=image_snippet_one.png",
         "tags": "ретро"
       },
       {
         "name": " Комета - Ретро",
         "url": "https://listen8.myradio24.com/8415",
-        "bitrate": 192,
+        "bitrate": 320,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2877,7 +2897,7 @@
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png",
-        "tags": "pop music"
+        "tags": "pop"
       },
       {
         "name": "POPFM Русское",
@@ -2898,7 +2918,7 @@
     ],
     "homepage": "https://rusradio.ru/",
     "favicon": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png",
-    "tags": "pop music"
+    "tags": "pop"
   },
   {
     "name": "Русское радио-2",
@@ -3153,7 +3173,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "70s, 80s, retro"
+        "tags": "1970s, 1980s, retro"
       },
       {
         "name": "Радио Юность",
@@ -3166,7 +3186,7 @@
     ],
     "homepage": "http://radiounost.ru/",
     "favicon": "https://top-radio.ru/assets/image/radio/180/radiounost.png",
-    "tags": "70s, 80s, retro"
+    "tags": "1970s, 1980s, retro"
   },
   {
     "name": "Business FM",
@@ -3209,7 +3229,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241022_204929966.jpg?alt=media&token=b32f8438-39b0-4fdd-aff6-96e778cc9bdf",
-        "tags": "humour, pop music"
+        "tags": "humour, pop"
       }
     ],
     "homepage": "https://comedy-radio.ru/",
@@ -3229,6 +3249,14 @@
       },
       {
         "name": "DFM",
+        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "DFM",
         "url": "https://hls-01-dfm.hostingradio.ru/dfm/playlist.m3u8",
         "bitrate": 100,
         "codec": "AAC",
@@ -3239,7 +3267,7 @@
         "name": "DFM - Chill",
         "url": "https://dfm-dfmchill.hostingradio.ru/dfmchill96.aacp",
         "bitrate": 96,
-        "codec": "AAC",
+        "codec": "AAC+",
         "favicon": "https://dfm.ru/uploads/favicon.ico",
         "tags": "ambient, chill, relax, relaxation music"
       },
@@ -3363,6 +3391,14 @@
   {
     "name": "Power Hit Radio",
     "streams": [
+      {
+        "name": "Power Hit Radio",
+        "url": "http://radio.dline-media.com/powerhit128",
+        "bitrate": 128,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": "classic hits, dance, hits, top100"
+      },
       {
         "name": "Power Hit (Мурманск)",
         "url": "https://radio.dline-media.com/powerhit128",
@@ -3520,12 +3556,12 @@
         "tags": ""
       },
       {
-        "name": "J-Rock (Japanese Rock Music)",
-        "url": "http://79.111.119.111:8000/jrock",
+        "name": "Glam Rock / Metal - Caprice Radio",
+        "url": "http://79.120.39.202:8000/glam",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "http://radcap.ru/apple-touch-icon.png",
-        "tags": "jrock"
+        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
+        "tags": "glam metal, glam rock"
       },
       {
         "name": "Acoustic Rock Radio",
