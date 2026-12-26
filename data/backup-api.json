@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798192820797,
+  "exportDate": 1798277571497,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -8128,12 +8128,6 @@
       "name": "Ростов-на-Дону",
       "stations": [
         {
-          "name": "(ПЛАН) Радио Орфей",
-          "freq": 97,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 90.2,
           "isDeleted": false,
@@ -8214,6 +8208,12 @@
         {
           "name": "Радио Монте-Карло",
           "freq": 103.7,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Орфей",
+          "freq": 97,
           "isDeleted": false,
           "deletedAt": null
         },

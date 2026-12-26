@@ -21633,10 +21633,357 @@
           "reason": "glitch_protect"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-26T09:35:12.609Z",
+      "status": "success",
+      "requiresAttention": false,
+      "attentionReasons": [],
+      "changes": {
+        "cities": {
+          "new": [],
+          "deleted": [],
+          "renamed": []
+        },
+        "stations": {
+          "new": [
+            {
+              "city": "Краснодар",
+              "name": "? (Вещало на 104,1)"
+            },
+            {
+              "city": "Мурманск",
+              "name": "&#160;"
+            },
+            {
+              "city": "Салехард",
+              "name": "Радио Радио"
+            },
+            {
+              "city": "Ханты-Мансийск",
+              "name": "Радио Радио"
+            }
+          ],
+          "deleted": [
+            {
+              "city": "Краснодар",
+              "name": "? (Вещало на 104,1)"
+            },
+            {
+              "city": "Мурманск",
+              "name": "&#160;"
+            },
+            {
+              "city": "Салехард",
+              "name": "Радио Радио"
+            },
+            {
+              "city": "Ханты-Мансийск",
+              "name": "Радио Радио"
+            }
+          ],
+          "renamed": [],
+          "frequency_migrated": []
+        }
+      },
+      "radioBrowser": {
+        "new": 0,
+        "changed": 28,
+        "deleted": 0,
+        "streamsAdded": 7,
+        "streamsRemoved": 7,
+        "changedStations": [
+          {
+            "name": "Волгоград FM",
+            "changes": [
+              "homepage",
+              "streams (-1)"
+            ]
+          },
+          {
+            "name": "Динамит FM",
+            "changes": [
+              "homepage",
+              "favicon",
+              "tags",
+              "streams (+1)"
+            ]
+          },
+          {
+            "name": "Дорожное радио",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Кавказ радио",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Культура",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Первое сетевое",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Вера",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Грозный",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Дача",
+            "changes": [
+              "streams (+1/-1)"
+            ]
+          },
+          {
+            "name": "Радио для двоих",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Звезда",
+            "changes": [
+              "streams (~)"
+            ]
+          },
+          {
+            "name": "Радио Максимум",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Маяк",
+            "changes": [
+              "tags",
+              "streams (+1/-1)"
+            ]
+          },
+          {
+            "name": "Радио Мир",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Олимп",
+            "changes": [
+              "streams (-1)"
+            ]
+          },
+          {
+            "name": "Радио Рекорд",
+            "changes": [
+              "streams (+1/-1)"
+            ]
+          },
+          {
+            "name": "Радио Родных Дорог",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио России",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Седьмое Небо",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Югра",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Maximum",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Радио Monte Carlo",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Самара-Максимум",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Татар радиосы",
+            "changes": [
+              "tags"
+            ]
+          },
+          {
+            "name": "Хит FM",
+            "changes": [
+              "streams (~)"
+            ]
+          },
+          {
+            "name": "DFM",
+            "changes": [
+              "streams (-1)"
+            ]
+          },
+          {
+            "name": "Rock FM",
+            "changes": [
+              "favicon",
+              "tags",
+              "streams (+3/-1)"
+            ]
+          },
+          {
+            "name": "Studio 21",
+            "changes": [
+              "tags"
+            ]
+          }
+        ]
+      },
+      "restored": [
+        {
+          "type": "station",
+          "city": "Владимир",
+          "name": "Маруся ФМ",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Владимир",
+          "name": "план Регион-Медиа",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Курск",
+          "name": "Наше радио / (ПЛАН) Радио Sputnik",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тверь",
+          "name": "Пилот Радио\nМ-Радио",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "(ПЛАН) Like FM",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "&#160;",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Мурманск",
+          "name": "Радио Record",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Псков",
+          "name": "Радио Энерджи (NRG)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Астрахань",
+          "name": "Радио Родных Дорог / (ПЛАН) Like FM",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Уфа",
+          "name": "Радио 1-й Канал",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Уфа",
+          "name": "Радио КП",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радио Chocolate",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радиопедия:Черновик/Радио Лето",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Екатеринбург",
+          "name": "Радиопедия:Черновик/Радио Спутник (Екатеринбург)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тюмень",
+          "name": "Радиопедия:Черновик/Радио Семёрка",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Тюмень",
+          "name": "Relax FM (Россия)",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Барнаул",
+          "name": "Рок Радио",
+          "reason": "glitch_protect"
+        },
+        {
+          "type": "station",
+          "city": "Улан-Удэ",
+          "name": "Радио МСМ",
+          "reason": "glitch_protect"
+        }
+      ]
     }
   ],
   "lastRun": {
-    "timestamp": "2026-12-25T10:02:45.577Z",
+    "timestamp": "2026-12-26T09:35:12.609Z",
     "status": "success",
     "recorded": true
   }

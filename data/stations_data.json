@@ -16,7 +16,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "32 radio, 87_9 fm, bryansk, music, rock"
+        "tags": "32 radio, bryansk, rock"
       },
       {
         "name": "32 Radio",
@@ -144,7 +144,7 @@
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "https://altaiforel.ru/images/vesti22_quad.png?crc=422115040",
-        "tags": "22, altaiy, barnaul, gtrk, vesti"
+        "tags": "altaiy, barnaul, gtrk, vesti, алтай"
       },
       {
         "name": "Вести ФМ",
@@ -181,19 +181,7 @@
   },
   {
     "name": "Волгоград FM",
-    "streams": [
-      {
-        "name": "Волгоград ФМ",
-        "url": "http://online.volgogradfm.ru:8000/vfm",
-        "bitrate": 0,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": ""
-      }
-    ],
-    "homepage": "https://www.volgogradfm.ru/",
-    "favicon": "",
-    "tags": ""
+    "streams": []
   },
   {
     "name": "Восток России",
@@ -232,7 +220,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "",
-        "tags": "32 kbps, news, talk"
+        "tags": "news, talk"
       },
       {
         "name": "Говорит Москва",
@@ -341,7 +329,19 @@
   },
   {
     "name": "Динамит FM",
-    "streams": []
+    "streams": [
+      {
+        "name": "Динамит FM",
+        "url": "https://s.fmplay.ru/abc3ba94",
+        "bitrate": 256,
+        "codec": "MP3",
+        "favicon": "https://pcradio.ru/images/stations/62e280c32067d.jpg",
+        "tags": "2000s, танцевальная"
+      }
+    ],
+    "homepage": "https://pcradio.ru/radio/dinamit-fm",
+    "favicon": "https://pcradio.ru/images/stations/62e280c32067d.jpg",
+    "tags": "2000s, танцевальная"
   },
   {
     "name": "Диполь FM",
@@ -376,7 +376,7 @@
         "bitrate": 116,
         "codec": "AAC",
         "favicon": "https://ui-avatars.com/api/?name=%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-        "tags": "eastern-europe, ru, russia"
+        "tags": ""
       },
       {
         "name": "Дорожное радио НН",
@@ -397,7 +397,7 @@
     ],
     "homepage": "https://hls-01-dorognoe-nostalgia.emgsound.ru/",
     "favicon": "https://dorognoe.ru/assets/default/i/fav_114x114.png",
-    "tags": "eastern-europe, ru, russia"
+    "tags": "moscow"
   },
   {
     "name": "ДРК-Петровск",
@@ -488,12 +488,12 @@
         "bitrate": 160,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "15, music, region 15, vladikavkaz"
+        "tags": "region 15, vladikavkaz"
       }
     ],
     "homepage": "https://rosradio-online.ru/detail_01437.htm",
     "favicon": "",
-    "tags": "15, music, region 15, vladikavkaz"
+    "tags": "region 15, vladikavkaz"
   },
   {
     "name": "Казак FM",
@@ -520,7 +520,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "chanson, kalina krasnaya, music, pop, vladimir"
+        "tags": "chanson, kalina krasnaya, pop, vladimir"
       }
     ],
     "homepage": "http://kalina.fm/",
@@ -592,7 +592,7 @@
         "bitrate": 64,
         "codec": "AAC+",
         "favicon": "",
-        "tags": "64 kbps aac+, classical, cultural news, folk, jazz"
+        "tags": "classical, cultural news, folk, jazz"
       },
       {
         "name": "Радио Культура / Radio Kultura",
@@ -600,12 +600,12 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "folk, jazz, moscow, music"
+        "tags": "folk, jazz, moscow"
       }
     ],
     "homepage": "https://www.cultradio.ru/",
     "favicon": "",
-    "tags": "64 kbps aac+, classical, cultural news, folk, jazz"
+    "tags": "classical, cultural news, folk, jazz"
   },
   {
     "name": "Лайт FM",
@@ -691,7 +691,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241023_130444173.jpg?alt=media&token=15622934-4fac-45a3-bbc2-d404203c495e",
-        "tags": "music, pop"
+        "tags": "pop"
       }
     ],
     "homepage": "https://tvrts.ru/",
@@ -715,7 +715,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "107_8 fm, moskva, music, pop, radio mv"
+        "tags": "moskva, pop, radio mv"
       }
     ],
     "homepage": "https://top-radio.ru/moskva/miliczejskaya-volna",
@@ -935,12 +935,12 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250512_120442952.jpg?alt=media&token=13dac08f-89c2-40aa-8742-88ec8eb5129d",
-        "tags": "different music, music, pervoe setevoe, pop"
+        "tags": "different music, pervoe setevoe, pop"
       }
     ],
     "homepage": "https://pervoesetevoe.ru/",
     "favicon": "https://pervoesetevoe.ru/wp-content/uploads/2022/08/02-lipeczk.png",
-    "tags": "different music, music, pervoe setevoe, pop"
+    "tags": "different music, pervoe setevoe, pop"
   },
   {
     "name": "Первое Спортивное радио",
@@ -971,7 +971,7 @@
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241214_232114763.jpg?alt=media&token=60964194-cab7-45a2-bd0b-0934708e8cf1",
-        "tags": "music, pi fm, pop, region 71, tula"
+        "tags": "pi fm, pop, region 71, tula"
       }
     ],
     "homepage": "http://pifm.ru/",
@@ -1199,7 +1199,7 @@
         "bitrate": 320,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241215_233114732.jpg?alt=media&token=5a4c722e-bfdf-47e6-88c3-b4fc20c06518",
-        "tags": "music, pi fm, pop, region 68, tambov"
+        "tags": "pi fm, pop, region 68, tambov"
       }
     ],
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241215_233114732.jpg?alt=media&token=5a4c722e-bfdf-47e6-88c3-b4fc20c06518"
@@ -1321,7 +1321,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241125_232925109.jpg?alt=media&token=a114cc47-2bea-41cb-af2e-b74c589c8043",
-        "tags": "borovichi, music, pop, region 53, vanya"
+        "tags": "borovichi, pop, region 53, vanya"
       },
       {
         "name": "Дядя Ваня на даче (18+) ",
@@ -1349,12 +1349,12 @@
         "bitrate": 96,
         "codec": "MP3",
         "favicon": "",
-        "tags": "96kbps, christian, gospel, orthodox, talk"
+        "tags": "christian, gospel, orthodox, talk"
       }
     ],
     "homepage": "http://stavropol-eparhia.ru/radio-vera-stavropol/",
     "favicon": "",
-    "tags": "96kbps, christian, gospel, orthodox, talk"
+    "tags": "christian, gospel, orthodox, talk"
   },
   {
     "name": "Радио Весна",
@@ -1389,7 +1389,7 @@
         "bitrate": 96,
         "codec": "AAC+",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241004_224614568.jpg?alt=media&token=5282d75e-eeb5-4734-94bb-1ca7e90d36e4",
-        "tags": "music"
+        "tags": ""
       }
     ],
     "homepage": "https://xn--80agcbs0bbbkgnm4k.xn--p1ai/",
@@ -1405,12 +1405,12 @@
         "bitrate": 0,
         "codec": "UNKNOWN",
         "favicon": "",
-        "tags": "grozniy, music, russian"
+        "tags": "grozniy, russian"
       }
     ],
     "homepage": "http://grozny.fm/",
     "favicon": "",
-    "tags": "grozniy, music, russian"
+    "tags": "grozniy, russian"
   },
   {
     "name": "Радио Дагестан",
@@ -1428,20 +1428,20 @@
         "tags": ""
       },
       {
-        "name": "радио дача Магнитогорск",
-        "url": "http://radio.o2promo.ru:8030/radio",
-        "bitrate": 128,
-        "codec": "MP3",
-        "favicon": "",
-        "tags": ""
-      },
-      {
         "name": "Радио Дача Волоколамск 87.6 FM",
         "url": "http://control1.craftradio.ru:8000/145_8bcdcddd",
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241202_225352050.jpg?alt=media&token=279c4ddb-087f-4b52-9142-837d82effb2b",
-        "tags": "dacha, music, pop, region 50, volokolamsk"
+        "tags": "dacha, pop, region 50, volokolamsk"
+      },
+      {
+        "name": "Радио Дача Калуга 105.6 FM",
+        "url": "http://online2.gkvr.ru:8000/dacha_klg_64.aac",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "null",
+        "tags": "kaluga, pop, radio dacha, rus hits"
       }
     ],
     "homepage": "https://www.radiodacha.ru/player.htm?region=1093",
@@ -1461,12 +1461,12 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "kostroma, music, pop"
+        "tags": "kostroma, pop"
       }
     ],
     "homepage": "https://top-radio.ru/kostroma/dlya-dvoix",
     "favicon": "",
-    "tags": "kostroma, music, pop"
+    "tags": "kostroma, pop"
   },
   {
     "name": "Радио За облаками",
@@ -1507,7 +1507,7 @@
         "name": "Звезда ТВ🌟(ТСЧ)",
         "url": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8",
         "bitrate": 0,
-        "codec": "UNKNOWN",
+        "codec": "AAC,H.264",
         "favicon": "https://m.tvzvezda.ru/favicon.ico",
         "tags": "военно-патриотическая, трк вс рф, трк вс рф военно-патриотическая"
       }
@@ -1597,7 +1597,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "",
-        "tags": "moscow, music, news, russia, talk"
+        "tags": "moscow, news, talk"
       },
       {
         "name": "Комсомольская правда Владивосток 90.4 FM",
@@ -1641,7 +1641,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241005_151549470.jpg?alt=media&token=c2791bcb-c4a3-4120-ba5f-49c3b987c8c6",
-        "tags": "music, pop"
+        "tags": "pop"
       },
       {
         "name": "Красная Армия",
@@ -1673,7 +1673,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240927_220851744.jpg?alt=media&token=a634dc40-70dd-4f82-aa4d-2d5cf28d5b04",
-        "tags": "music, pop"
+        "tags": "pop"
       },
       {
         "name": "Первое радио Краснодар 102.7 FM",
@@ -1681,7 +1681,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240817_133508480.jpg?alt=media&token=4e4046d6-677b-4352-873a-109d6f6a1f23",
-        "tags": "music, news, pop"
+        "tags": "news, pop"
       }
     ],
     "homepage": "https://tvkrasnodar.ru/",
@@ -1725,12 +1725,12 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "maximum, music, rock"
+        "tags": "maximum, rock"
       }
     ],
     "homepage": "https://top-radio.ru/web/maximum",
     "favicon": "",
-    "tags": "maximum, music, rock"
+    "tags": "maximum, rock"
   },
   {
     "name": "Радио Марий Эл",
@@ -1745,7 +1745,7 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
-        "tags": "music, news, talk"
+        "tags": "news, talk"
       },
       {
         "name": "Радио Маяк Кострома 100.9 FM",
@@ -1753,7 +1753,7 @@
         "bitrate": 64,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "music, news, politics, radio mayak, talk"
+        "tags": "news, politics, radio mayak, talk"
       },
       {
         "name": "Маяк (Кузбасс)",
@@ -1761,20 +1761,20 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://vesti42.ru/wp-content/uploads/2021/02/cropped-favicon-180x180.png",
-        "tags": "музыка, новости"
+        "tags": "новости"
       },
       {
-        "name": "Старый Маяк",
-        "url": "https://yacht-radio.lv:1175/stream",
-        "bitrate": 320,
+        "name": "Радиостация Маяк Москва 128kbs",
+        "url": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps",
+        "bitrate": 128,
         "codec": "MP3",
-        "favicon": "https://i.etsystatic.com/34399975/r/il/46739a/5733038281/il_fullxfull.5733038281_i9e4.jpg",
-        "tags": "ретро"
+        "favicon": "",
+        "tags": "news, talk"
       }
     ],
     "homepage": "http://vesti42.ru/",
     "favicon": "https://vesti42.ru/wp-content/uploads/2021/02/cropped-favicon-180x180.png",
-    "tags": "музыка, новости"
+    "tags": "новости"
   },
   {
     "name": "Радио Мегаполис",
@@ -1801,7 +1801,7 @@
         "bitrate": 64,
         "codec": "AAC+",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241004_225518367.jpg?alt=media&token=6c2bed2c-9677-410f-a70d-07ebd706821a",
-        "tags": "music, pop"
+        "tags": "pop"
       }
     ],
     "homepage": "https://www.radio-megapolis.ru/",
@@ -1825,7 +1825,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
-        "tags": "music, pop"
+        "tags": "pop"
       },
       {
         "name": "Радиоканал Мелодия",
@@ -1853,7 +1853,7 @@
         "bitrate": 325,
         "codec": "AAC+",
         "favicon": "",
-        "tags": "barnaul, music, wapmahka, барнаул, местные новости"
+        "tags": "barnaul, wapmahka, барнаул, местные новости, новосибирск"
       },
       {
         "name": "Радио МИР",
@@ -1861,7 +1861,7 @@
         "bitrate": 308,
         "codec": "AAC+",
         "favicon": "https://i.ibb.co/ygdPW3d/image.png",
-        "tags": "music, wapmahka, музыка, новости, разговорное"
+        "tags": "wapmahka, новости, разговорное, разговорный"
       },
       {
         "name": "Радио Мир Смоленск 103.1 FM",
@@ -1869,7 +1869,7 @@
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "103_1 fm, music, pop, radio mir, smolensk"
+        "tags": "pop, radio mir, smolensk, world"
       },
       {
         "name": "Радио Мир Владикавказ 91.6 FM",
@@ -1882,7 +1882,7 @@
     ],
     "homepage": "https://radiomir.fm/",
     "favicon": "https://i.ibb.co/ygdPW3d/image.png",
-    "tags": "music, wapmahka, музыка, новости, разговорное"
+    "tags": "wapmahka, новости, разговорное, разговорный"
   },
   {
     "name": "Радио Мира Белогорья",
@@ -1941,7 +1941,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "105_3 fm, moskva, music, news, radio moscow"
+        "tags": "moskva, news, radio moscow, talk"
       }
     ],
     "homepage": "https://icecast-vgtrk.cdnvideo.ru/moscowtalk128?v=1640610887877",
@@ -1993,7 +1993,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_211946328.jpg?alt=media&token=9cd042e6-7d27-49f4-880a-999c76ef1763",
-        "tags": "christian, music, news, religious, talk"
+        "tags": "christian, news, religious, talk, vera"
       }
     ],
     "homepage": "https://radioobraz.ru/",
@@ -2002,19 +2002,7 @@
   },
   {
     "name": "Радио Олимп",
-    "streams": [
-      {
-        "name": "Радио Олимп",
-        "url": "http://online.olimpfm.ru:8000/olimp",
-        "bitrate": 64,
-        "codec": "AAC+",
-        "favicon": "",
-        "tags": ""
-      }
-    ],
-    "homepage": "",
-    "favicon": "",
-    "tags": ""
+    "streams": []
   },
   {
     "name": "Радио Онгушт",
@@ -2100,8 +2088,8 @@
         "tags": ""
       },
       {
-        "name": "Радио Рекорд 2step",
-        "url": "http://radiorecord.hostingradio.ru/2step96.aacp",
+        "name": "Радио Рекорд Breaks",
+        "url": "http://radiorecord.hostingradio.ru/brks96.aacp",
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "http://radiorecord.ru/icons/apple-touch-icon.png",
@@ -2129,7 +2117,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "chanson, music, pop, rrd"
+        "tags": "chanson, pop, rrd"
       },
       {
         "name": "Радио Родных Дорог Семёнов 106.7 FM",
@@ -2137,12 +2125,12 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_000229150.jpg?alt=media&token=d7b2a8c7-5700-4c55-98c2-8846031700ca",
-        "tags": "music, nostalgia, pop, rrd, semenov"
+        "tags": "nostalgia, pop, rrd, semenov"
       }
     ],
     "homepage": "https://top-radio.ru/web/rodnyix-dorog",
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_000229150.jpg?alt=media&token=d7b2a8c7-5700-4c55-98c2-8846031700ca",
-    "tags": "chanson, music, pop, rrd"
+    "tags": "chanson, pop, rrd"
   },
   {
     "name": "Радио Рокс",
@@ -2189,7 +2177,7 @@
         "bitrate": 64,
         "codec": "AAC+",
         "favicon": "",
-        "tags": "music, news, talk"
+        "tags": "news, talk"
       },
       {
         "name": "Радио России (Radio Russia)",
@@ -2197,7 +2185,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "",
-        "tags": "music, news, talk"
+        "tags": "news, talk"
       },
       {
         "name": "Радио России (Radio Russia)",
@@ -2205,7 +2193,7 @@
         "bitrate": 64,
         "codec": "MP3",
         "favicon": "",
-        "tags": "music, news, talk"
+        "tags": "news, talk"
       },
       {
         "name": "Радио России / ГТРК \"Орел\"",
@@ -2218,7 +2206,7 @@
     ],
     "homepage": "http://www.radiorus.ru/",
     "favicon": "https://vestiorel.ru/favicon.png",
-    "tags": "music, news, talk"
+    "tags": "news, talk"
   },
   {
     "name": "Радио Русские песни",
@@ -2301,12 +2289,12 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "100_6 fm, 7 nevo, dedovichi, music, pop"
+        "tags": "7 nevo, dedovichi, pop"
       }
     ],
     "homepage": "https://top-radio.ru/web/sedmoe-nebo",
     "favicon": "",
-    "tags": "100_6 fm, 7 nevo, dedovichi, music, pop"
+    "tags": "7 nevo, dedovichi, pop"
   },
   {
     "name": "Радио Семёрка",
@@ -2353,7 +2341,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241008_175133555.jpg?alt=media&token=ae43a0c7-60da-4f7e-aa10-bfe3db95d518",
-        "tags": "music, pop"
+        "tags": "pop"
       }
     ],
     "homepage": "https://radiosibir.ru/",
@@ -2377,7 +2365,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250112_152656756.jpg?alt=media&token=2c098c2b-9993-4e58-8d4d-003685bed747",
-        "tags": "91_5, army, news, politics, spb"
+        "tags": "army, news, politics, spb, sputnik"
       },
       {
         "name": "Спутник FM (Уфа)",
@@ -2422,7 +2410,7 @@
       {
         "name": "Радио Трансмит",
         "url": "https://radio.transmit.ru/listen/transmit/transmit_128.mp3",
-        "bitrate": 128,
+        "bitrate": 192,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2433,7 +2421,7 @@
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "null",
-        "tags": "35, cherepovets, music, pop, region 35"
+        "tags": "cherepovets, pop, region 35"
       }
     ],
     "homepage": "https://radio.transmit.ru/public/transmit",
@@ -2497,12 +2485,12 @@
         "bitrate": 320,
         "codec": "AAC",
         "favicon": "",
-        "tags": "music, variety"
+        "tags": "variety"
       }
     ],
     "homepage": "https://ugra-tv.ru/radio/",
     "favicon": "",
-    "tags": "music, variety"
+    "tags": "variety"
   },
   {
     "name": "Радио Южная Волна",
@@ -2566,7 +2554,7 @@
       {
         "name": "Radio Chocolate",
         "url": "http://choco.hostingradio.ru:10010/fm",
-        "bitrate": 128,
+        "bitrate": 256,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2649,7 +2637,7 @@
         "bitrate": 100,
         "codec": "AAC",
         "favicon": "",
-        "tags": "alternative, international music, modern rock, pop rock, rock"
+        "tags": "alternative, international, modern rock, pop rock, rock"
       },
       {
         "name": "Maximum",
@@ -2678,7 +2666,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-    "tags": "rock - pop-rock"
+    "tags": "alternative, international, modern rock, pop rock, rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -2689,7 +2677,7 @@
         "bitrate": 100,
         "codec": "AAC",
         "favicon": "",
-        "tags": "easy-listening, lounge, pop"
+        "tags": "easy listening, lounge, pop"
       },
       {
         "name": "Monte Carlo: Sweet",
@@ -2710,7 +2698,7 @@
     ],
     "homepage": "https://montecarlo.ru/",
     "favicon": "https://montecarlo.ru/uploads/c3/bf/7f1e845364f1656b13c402e6e8ee.png",
-    "tags": "easy-listening, lounge, pop"
+    "tags": "easy listening, lounge, pop"
   },
   {
     "name": "Радио № 1",
@@ -2725,7 +2713,7 @@
         "bitrate": 160,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241030_182408770.jpg?alt=media&token=bafc64f8-a6b6-40a7-8b8c-620ff29757b7",
-        "tags": "music, pop, retro"
+        "tags": "pop, retro"
       },
       {
         "name": "Nostalgie FM Makhachkala",
@@ -2889,7 +2877,7 @@
         "bitrate": 100,
         "codec": "AAC",
         "favicon": "",
-        "tags": "music, pop, russian music, russian pop"
+        "tags": "pop, russian music, russian pop"
       },
       {
         "name": "Русское Радио",
@@ -2941,12 +2929,12 @@
         "bitrate": 192,
         "codec": "MP3",
         "favicon": "https://vk.com/images/icons/pwa/favicon_32.png?12",
-        "tags": "music, rock"
+        "tags": "rock"
       }
     ],
     "homepage": "https://vk.com/samara_maximum",
     "favicon": "https://vk.com/images/icons/pwa/favicon_32.png?12",
-    "tags": "music, rock"
+    "tags": "rock"
   },
   {
     "name": "Север FM",
@@ -3021,12 +3009,12 @@
         "bitrate": 0,
         "codec": "AAC",
         "favicon": "null",
-        "tags": "music"
+        "tags": ""
       }
     ],
     "homepage": "https://top-radio.ru/kazan/tatar-radiosyi",
     "favicon": "",
-    "tags": "music"
+    "tags": ""
   },
   {
     "name": "ТКР FM",
@@ -3110,8 +3098,8 @@
       {
         "name": "Ретро Хит",
         "url": "http://air.volna.top/Retro",
-        "bitrate": 128,
-        "codec": "MP3",
+        "bitrate": 48,
+        "codec": "AAC",
         "favicon": "",
         "tags": ""
       },
@@ -3165,7 +3153,7 @@
         "bitrate": 64,
         "codec": "AAC+",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240625_153231290.jpg?alt=media&token=4c26e983-bc17-4bd3-b16d-25becfdf6d52",
-        "tags": "humour, music"
+        "tags": "humour"
       }
     ],
     "homepage": "https://www.veseloeradio.ru/",
@@ -3257,14 +3245,6 @@
       },
       {
         "name": "DFM",
-        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "",
-        "tags": ""
-      },
-      {
-        "name": "DFM",
         "url": "https://hls-01-dfm.hostingradio.ru/dfm/playlist.m3u8",
         "bitrate": 100,
         "codec": "AAC",
@@ -3341,7 +3321,7 @@
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "null",
-        "tags": "love radio, music, pop, tuapse"
+        "tags": "love radio, pop, tuapse"
       },
       {
         "name": "Radio Caprice - LOVE SONGS",
@@ -3509,7 +3489,7 @@
         "bitrate": 80,
         "codec": "AAC+",
         "favicon": "",
-        "tags": "chill, chillout, music, relax, relaxing"
+        "tags": "chill, chillout, relax, relaxing"
       }
     ],
     "homepage": "https://relax-fm.ru/",
@@ -3549,6 +3529,22 @@
     "streams": [
       {
         "name": "Rock FM",
+        "url": "http://nashe.streamr.ru/rock-128.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+        "tags": "russian rock"
+      },
+      {
+        "name": "Rock FM",
+        "url": "http://nashe2.hostingradio.ru/rock-128.mp3",
+        "bitrate": 0,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": ""
+      },
+      {
+        "name": "Rock FM",
         "url": "https://nashe1.hostingradio.ru:80/rock-128.mp3?wcid=10ed2ab6-e2e8-4384-aca0-34a1a6cbbc6e&stationId=rock-main",
         "bitrate": 0,
         "codec": "MP3",
@@ -3556,12 +3552,12 @@
         "tags": ""
       },
       {
-        "name": "Glam Rock / Metal - Caprice Radio",
-        "url": "http://79.120.39.202:8000/glam",
+        "name": "J-Rock (Japanese Rock Music)",
+        "url": "http://79.111.119.111:8000/jrock",
         "bitrate": 320,
         "codec": "AAC+",
-        "favicon": "http://radcap.ru/graf2/radcaplogo.png",
-        "tags": "glam metal, glam rock"
+        "favicon": "http://radcap.ru/apple-touch-icon.png",
+        "tags": "jrock"
       },
       {
         "name": "Acoustic Rock Radio",
@@ -3573,8 +3569,8 @@
       }
     ],
     "homepage": "https://www.rockfm.ru/",
-    "favicon": "https://www.rockfm.ru/favicons/apple-touch-icon.png",
-    "tags": ""
+    "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
+    "tags": "russian rock"
   },
   {
     "name": "Royal Radio",
@@ -3593,7 +3589,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240914_182901897.jpg?alt=media&token=626d997e-3455-45d9-862d-a56e81597adc",
-        "tags": "music"
+        "tags": ""
       },
       {
         "name": "Royal Club",
@@ -3625,7 +3621,7 @@
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "https://studio21.ru/favicon.png",
-        "tags": "hip-hop, rap, trap"
+        "tags": "hip hop, rap, trap"
       },
       {
         "name": "Studio 21 Киров 101.8 FM",
@@ -3633,7 +3629,7 @@
         "bitrate": 128,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250104_181202068.jpg?alt=media&token=45117720-2d13-4d68-9d6a-a7412bb38977",
-        "tags": "kirov, music, pop, region 43, studio 21"
+        "tags": "kirov, pop, region 43, studio 21"
       },
       {
         "name": "Studio 21 Санкт-Петербург 95.5 FM",
@@ -3641,11 +3637,11 @@
         "bitrate": 256,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240705_204836447.jpg?alt=media&token=ea576874-4dc0-4ea3-b45d-9f9b5f95506c",
-        "tags": "music"
+        "tags": ""
       }
     ],
     "homepage": "https://studio21.ru/",
     "favicon": "https://studio21.ru/favicon.png",
-    "tags": "hip-hop, rap, trap"
+    "tags": "hip hop, rap, trap"
   }
 ]
