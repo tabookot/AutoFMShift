@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798277571497,
+  "exportDate": 1798365411837,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -9041,12 +9041,6 @@
       "name": "Саранск",
       "stations": [
         {
-          "name": "(ПЛАН) Радио Вера",
-          "freq": 98.2,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 90.6,
           "isDeleted": false,
@@ -9097,6 +9091,12 @@
         {
           "name": "Радио Ваня",
           "freq": 104.1,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Вера",
+          "freq": 98.2,
           "isDeleted": false,
           "deletedAt": null
         },
