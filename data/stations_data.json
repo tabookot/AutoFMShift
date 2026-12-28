@@ -171,12 +171,12 @@
         "url": "http://vladfm.ru:8000/vfm?1702126392317",
         "bitrate": 128,
         "codec": "MP3",
-        "favicon": "http://vladivostokfm.ru/favicon.ico",
+        "favicon": "",
         "tags": "dance"
       }
     ],
     "homepage": "http://vladivostokfm.ru/",
-    "favicon": "http://vladivostokfm.ru/favicon.ico",
+    "favicon": "",
     "tags": "dance"
   },
   {
@@ -487,7 +487,7 @@
         "url": "http://radio.alania.net:8000/kvk",
         "bitrate": 160,
         "codec": "MP3",
-        "favicon": "null",
+        "favicon": "",
         "tags": "region 15, vladikavkaz"
       }
     ],
@@ -1428,20 +1428,20 @@
         "tags": ""
       },
       {
+        "name": "радио дача Магнитогорск",
+        "url": "http://radio.o2promo.ru:8030/radio",
+        "bitrate": 128,
+        "codec": "MP3",
+        "favicon": "",
+        "tags": ""
+      },
+      {
         "name": "Радио Дача Волоколамск 87.6 FM",
         "url": "http://control1.craftradio.ru:8000/145_8bcdcddd",
         "bitrate": 0,
         "codec": "MP3",
         "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241202_225352050.jpg?alt=media&token=279c4ddb-087f-4b52-9142-837d82effb2b",
         "tags": "dacha, pop, region 50, volokolamsk"
-      },
-      {
-        "name": "Радио Дача Калуга 105.6 FM",
-        "url": "http://online2.gkvr.ru:8000/dacha_klg_64.aac",
-        "bitrate": 0,
-        "codec": "AAC",
-        "favicon": "null",
-        "tags": "kaluga, pop, radio dacha, rus hits"
       }
     ],
     "homepage": "https://www.radiodacha.ru/player.htm?region=1093",
@@ -1820,14 +1820,6 @@
         "tags": "old time radio"
       },
       {
-        "name": "Радио Мелодия Воронеж 106.8 FM",
-        "url": "http://icecast.mediaalliance.cdnvideo.ru/mediaalliance",
-        "bitrate": 0,
-        "codec": "MP3",
-        "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
-        "tags": "pop"
-      },
-      {
         "name": "Радиоканал Мелодия",
         "url": "http://stream128.melodiafm.spb.ru:8000/melodia128",
         "bitrate": 128,
@@ -1837,7 +1829,7 @@
       }
     ],
     "homepage": "http://melodiafm.spb.ru/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
+    "favicon": "",
     "tags": "old time radio"
   },
   {
@@ -1876,7 +1868,7 @@
         "url": "http://icecast.mir24.tv:8000/Mir_Vladikavkaz",
         "bitrate": 64,
         "codec": "MP3",
-        "favicon": "null",
+        "favicon": "",
         "tags": "pop, russian"
       }
     ],
@@ -2554,7 +2546,7 @@
       {
         "name": "Radio Chocolate",
         "url": "http://choco.hostingradio.ru:10010/fm",
-        "bitrate": 256,
+        "bitrate": 128,
         "codec": "MP3",
         "favicon": "",
         "tags": ""
@@ -2666,7 +2658,7 @@
     ],
     "homepage": "https://maximum.ru/",
     "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
-    "tags": "alternative, international, modern rock, pop rock, rock"
+    "tags": "rock - pop-rock"
   },
   {
     "name": "Радио Monte Carlo",
@@ -3072,7 +3064,7 @@
         "tags": "поп-музыка"
       }
     ],
-    "homepage": "https://ruradio.net/ulyanovsk/ulyanovsk-fm-1042-fm-gFeVDpD3oe",
+    "homepage": "https://wwv.zvuch.com/radio-online/ulyanovsk-fm",
     "favicon": "https://ruradio.net/api/img/w150/f7/f77c947c874ac7de2aa19b337a758469.jpeg",
     "tags": "поп-музыка"
   },
@@ -3254,6 +3246,14 @@
         "codec": "AAC",
         "favicon": "",
         "tags": "dfm"
+      },
+      {
+        "name": "DFM",
+        "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
+        "bitrate": 0,
+        "codec": "AAC",
+        "favicon": "",
+        "tags": ""
       },
       {
         "name": "DFM",
@@ -3540,12 +3540,12 @@
     "name": "Rock FM",
     "streams": [
       {
-        "name": "Rock FM",
-        "url": "http://nashe.streamr.ru/rock-128.mp3",
+        "name": "ROCK FM",
+        "url": "http://nashe1.hostingradio.ru/rock-128.mp3",
         "bitrate": 0,
         "codec": "MP3",
-        "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
-        "tags": "russian rock"
+        "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
+        "tags": ""
       },
       {
         "name": "Rock FM",
@@ -3580,9 +3580,9 @@
         "tags": "accordion, acoustic, acoustic rock, autor-interprete, cantautor"
       }
     ],
-    "homepage": "https://www.rockfm.ru/",
-    "favicon": "https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png",
-    "tags": "russian rock"
+    "homepage": "http://www.rockfm.ru/",
+    "favicon": "https://lh3.googleusercontent.com/D3taObR7tfyhwDFY40VS8DIVri7iif5RuzI9C-mXxRwF41vGZ_dO_n6MWM57P-mZczFC=w300",
+    "tags": ""
   },
   {
     "name": "Royal Radio",

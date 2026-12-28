@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798365411837,
+  "exportDate": 1798455573228,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -8725,7 +8725,7 @@
           "deletedAt": null
         },
         {
-          "name": "Хит FM",
+          "name": "Хит FM (Россия)",
           "freq": 106.6,
           "isDeleted": false,
           "deletedAt": null
@@ -11088,7 +11088,7 @@
           "deletedAt": null
         },
         {
-          "name": "Хит FM",
+          "name": "Хит FM (Россия)",
           "freq": 87.6,
           "isDeleted": false,
           "deletedAt": null
