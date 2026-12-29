@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798455573228,
+  "exportDate": 1798540605798,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -5355,12 +5355,6 @@
       "name": "Майкоп",
       "stations": [
         {
-          "name": "(ПЛАН) Пи FM",
-          "freq": 95.5,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Вести FM",
           "freq": 96.5,
           "isDeleted": false,
@@ -5393,6 +5387,12 @@
         {
           "name": "Казак FM",
           "freq": 101.5,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Пи FM",
+          "freq": 95.5,
           "isDeleted": false,
           "deletedAt": null
         },
