@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798540605798,
+  "exportDate": 1798626383021,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -1790,6 +1790,12 @@
           "deletedAt": null
         },
         {
+          "name": "Песни от всей души",
+          "freq": 93.4,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
           "name": "Радио 7 на семи холмах",
           "freq": 94.9,
           "isDeleted": false,
@@ -3280,12 +3286,6 @@
       "name": "Казань",
       "stations": [
         {
-          "name": "(ПЛАН) Радио Орфей",
-          "freq": 92.7,
-          "isDeleted": false,
-          "deletedAt": null
-        },
-        {
           "name": "Бизнес FM",
           "freq": 93.5,
           "isDeleted": false,
@@ -3384,6 +3384,12 @@
         {
           "name": "Радио Монте-Карло",
           "freq": 106.3,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Орфей",
+          "freq": 92.7,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12656,6 +12662,12 @@
       "type": "station",
       "city": "Астрахань",
       "name": "Радио Родных Дорог / (ПЛАН) Like FM",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Волгоград",
+      "name": "Радио Волгоград 24",
       "reason": "glitch_protect"
     },
     {
