@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798626383021,
+  "exportDate": 1798712605385,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -8564,7 +8564,7 @@
           "deletedAt": null
         },
         {
-          "name": "Like FM",
+          "name": "Like FM / (ПЛАН) Маруся FM",
           "freq": 99,
           "isDeleted": false,
           "deletedAt": null
