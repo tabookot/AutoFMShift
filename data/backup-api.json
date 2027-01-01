@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798712605385,
+  "exportDate": 1798800534478,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -2469,8 +2469,8 @@
           "deletedAt": null
         },
         {
-          "name": "Европа Плюс",
-          "freq": 101.2,
+          "name": "Европа Плюс (Россия)",
+          "freq": 92.7,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -2657,6 +2657,12 @@
         {
           "name": "Monte Carlo",
           "freq": 106.2,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Radio Record",
+          "freq": 101.2,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12698,6 +12704,12 @@
       "type": "station",
       "city": "Екатеринбург",
       "name": "Радиопедия:Черновик/Радио Спутник (Екатеринбург)",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Екатеринбург",
+      "name": "Studio 21",
       "reason": "glitch_protect"
     },
     {
