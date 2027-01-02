@@ -1,7 +1,7 @@
 {
   "type": "api-cache",
   "appVersion": "github-action",
-  "exportDate": 1798800534478,
+  "exportDate": 1798884053575,
   "totalCities": 81,
   "source": "AutoFMShift API Backup",
   "cities": {
@@ -9942,7 +9942,7 @@
           "deletedAt": null
         },
         {
-          "name": "Новое радио",
+          "name": "Новое Радио",
           "freq": 103.9,
           "isDeleted": false,
           "deletedAt": null
@@ -9954,8 +9954,14 @@
           "deletedAt": null
         },
         {
-          "name": "Радио 7 на Семи Холмах",
+          "name": "Радио 7 на семи холмах",
           "freq": 100.3,
+          "isDeleted": false,
+          "deletedAt": null
+        },
+        {
+          "name": "Радио Ваня",
+          "freq": 101.8,
           "isDeleted": false,
           "deletedAt": null
         },
@@ -12632,6 +12638,12 @@
       "type": "station",
       "city": "Курск",
       "name": "Наше радио / (ПЛАН) Радио Sputnik",
+      "reason": "glitch_protect"
+    },
+    {
+      "type": "station",
+      "city": "Тамбов",
+      "name": "Радио Энерджи (NRG) / (ПЛАН) Радио Ваня",
       "reason": "glitch_protect"
     },
     {
